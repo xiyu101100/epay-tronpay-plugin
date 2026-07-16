@@ -5,7 +5,6 @@
 ## 相关项目
 
 - 适配的易支付源码：[lopinx/epay](https://github.com/lopinx/epay)
-- 汇率实现参考：[LightCountry/TokenPay](https://github.com/LightCountry/TokenPay)
 - TRON 主网数据：[TronGrid](https://www.trongrid.io/)
 
 本仓库只提供支付插件，不包含、不修改、不重新发布完整易支付源码。
